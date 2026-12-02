@@ -1,8 +1,8 @@
 ---
 id: BL-058
 title: Создать документ \Счет-фактура на аванс\
-status: in-progress  # inbox | backlog | todo | in-progress | in-development | done | canceled
-priority: now        # колонка выбирается вручную: now | development | next | later; дедлайн не влияет
+status: ready-for-development # inbox | backlog | todo | in-progress | in-development | done | canceled
+priority: ready      # колонка выбирается вручную: now | development | next | later; дедлайн не влияет
 moscow: must         # влияние на систему и бизнес: must | should | could | wont
 impact: Удовлетворение требований ФНС
 type: analysis       # analysis | dev | consult | research | support
@@ -13,6 +13,7 @@ created: 2026-11-16
 deadline: 2026-11-30 # ГГГГ-ММ-ДД, можно оставить пустым
 bitrix:              # ссылка на задачу в Битрикс24, если есть
 closed:              # заполняется автоматически при закрытии
+sprint: current
 ---
 
 ## Описание
@@ -27,3 +28,4 @@ closed:              # заполняется автоматически при 
 
 ## Журнал
 - 2026-11-16 — задача заведена (дашборд)
+- 2026-12-02 — статус: В работе → Готово к реализации; колонка: В работе → Готово к реализации

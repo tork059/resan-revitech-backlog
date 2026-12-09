@@ -6,7 +6,7 @@
 
 **[Дашборд](https://tork059.github.io/resan-revitech-backlog/)** · [Архив](archive/README.md) · [Инструкция](docs/GUIDE.md) · [＋ Новая задача](https://github.com/tork059/resan-revitech-backlog/issues/new?template=task.yml)
 
-![в работе: 1](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-1-7aa2f7?style=flat-square) ![в разработке: 3](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5-3-bb9af7?style=flat-square) ![горит: 7](https://img.shields.io/badge/%D0%B3%D0%BE%D1%80%D0%B8%D1%82-7-f7768e?style=flat-square) ![сейчас: 1](https://img.shields.io/badge/%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-1-e06c75?style=flat-square) ![Must для бизнеса: 8](https://img.shields.io/badge/Must_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0-8-c0392b?style=flat-square) ![всего активных: 21](https://img.shields.io/badge/%D0%B2%D1%81%D0%B5%D0%B3%D0%BE_%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-21-565f89?style=flat-square) ![закрыто за 30 дн: 10](https://img.shields.io/badge/%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D0%BE_%D0%B7%D0%B0_30_%D0%B4%D0%BD-10-9ece6a?style=flat-square)
+![в работе: 1](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-1-7aa2f7?style=flat-square) ![в разработке: 3](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5-3-bb9af7?style=flat-square) ![горит: 6](https://img.shields.io/badge/%D0%B3%D0%BE%D1%80%D0%B8%D1%82-6-f7768e?style=flat-square) ![сейчас: 1](https://img.shields.io/badge/%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-1-e06c75?style=flat-square) ![Must для бизнеса: 8](https://img.shields.io/badge/Must_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0-8-c0392b?style=flat-square) ![всего активных: 20](https://img.shields.io/badge/%D0%B2%D1%81%D0%B5%D0%B3%D0%BE_%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-20-565f89?style=flat-square) ![закрыто за 30 дн: 11](https://img.shields.io/badge/%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D0%BE_%D0%B7%D0%B0_30_%D0%B4%D0%BD-11-9ece6a?style=flat-square)
 
 <sub>Сводка собрана автоматически 09.12.2026 · не редактируйте этот файл вручную</sub>
 
@@ -15,7 +15,6 @@
 > [!CAUTION]
 > **Горит — срок истёк или наступает в ближайшие 3 дн.**
 >
-> - `BL-030` [Сделать обработку удаления помеченных объектов](tasks/BL-030-sdelat-obrabotku-udaleniya-pomechennyh-obektov.md) — 20.11 · 🔴 просрочено на 19 дн.
 > - `BL-060` [УПД. Доработать заполнение ПП и счетов-фактуры](tasks/BL-060-upd-dorabotat-zapolnenie-pp-i-schetov-faktury.md) — 30.11 · 🔴 просрочено на 9 дн.
 > - `BL-051` [Признак "ОсновнойКонтргаент" в карточках](tasks/BL-051-priznak-osnovnoykontrgaent-v-kartochkah.md) — 30.11 · 🔴 просрочено на 9 дн.
 > - `BL-059` [УКД\|УПД. Доработать заполнение обособленных подразделений](tasks/BL-059-ukd-upd-dorabotat-zapolnenie-obosoblennyh-podraz.md) — 30.11 · 🔴 просрочено на 9 дн.
@@ -28,7 +27,7 @@
 | Проект | Прогресс | Активных | Ближайший срок | Страница проекта |
 |:--|:--|:--|:--|:--|
 | **Автоматизация бухгалтерии** | `▰▰▰▰▰▰▱▱▱▱` 15/23 | 8 | `BL-058` 30.11 · 🔴 просрочено на 9 дн. | [открыть ↗](https://tork059.github.io/resan-revitech-buh/) |
-| **Оптимизация 1С:УТ** | `▰▰▰▰▰▱▱▱▱▱` 8/17 | 9 | `BL-030` 20.11 · 🔴 просрочено на 19 дн. | [открыть ↗](https://tork059.github.io/resan-ut-optimization/) |
+| **Оптимизация 1С:УТ** | `▰▰▰▰▰▱▱▱▱▱` 9/17 | 8 | `BL-020` 20.12 · через 11 дн. | [открыть ↗](https://tork059.github.io/resan-ut-optimization/) |
 
 ## 🎯 В работе
 
@@ -50,9 +49,7 @@ _Нет задач, готовых к передаче разработчика�
 
 ## 👀 На тестировании
 
-| ID | Задача | Срок | MoSCoW | Проект |
-|:--|:--|:--|:--|:--|
-| `BL-030` | [Сделать обработку удаления помеченных объектов](tasks/BL-030-sdelat-obrabotku-udaleniya-pomechennyh-obektov.md) | 20.11 · 🔴 просрочено на 19 дн. | 🟧 Should | Оптимизация УТ |
+_Нет задач на тестировании._
 
 ## 📅 На следующий спринт
 
@@ -85,11 +82,10 @@ _Нет задач, готовых к передаче разработчика�
 
 </details>
 
-<details><summary><b>🟧 Should — важно, но есть обходной путь · 6</b></summary>
+<details><summary><b>🟧 Should — важно, но есть обходной путь · 5</b></summary>
 
 | ID | Задача | Влияние на систему и бизнес | Колонка |
 |:--|:--|:--|:--|
-| `BL-030` | [Сделать обработку удаления помеченных объектов](tasks/BL-030-sdelat-obrabotku-udaleniya-pomechennyh-obektov.md) | Инструмент для безопасного удаления помеченных; эффект зависит от замера объёма базы | 👀 На тестировании |
 | `BL-046` | [Автоматизация оформления заявки на расходование средств](tasks/BL-046-avtomatizatsiya-oformleniya-zayavki-na-rashodova.md) | Альтернатива SberAPI. Необходимо автоматизировать процесс согласования и исполнения заявок на расходование средств | 📅 На следующий спринт |
 | `BL-006` | [Настроить автозапуск обмена, права и уведомления](tasks/BL-006-nastroit-avtozapusk-obmena-prava-i-uvedomleniya.md) | Автоматический обмен УТ → БП убирает ручную выгрузку дважды в месяц, двойной ввод и дубли в бухгалтерии; сейчас учёт держится на ручном труде — обходной путь есть | 🗂 Бэклог |
 | `BL-012` | [SberAPI. Выписки банка и платежные поручения](tasks/BL-012-avtomatizirovat-bankovskie-vypiski-i-platezhki.md) | Экономит ручной труд с выписками и платёжками; на достоверность учёта влияет умеренно | 📅 На следующий спринт |

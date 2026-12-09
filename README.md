@@ -6,7 +6,7 @@
 
 **[Дашборд](https://tork059.github.io/resan-revitech-backlog/)** · [Архив](archive/README.md) · [Инструкция](docs/GUIDE.md) · [＋ Новая задача](https://github.com/tork059/resan-revitech-backlog/issues/new?template=task.yml)
 
-![в работе: 1](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-1-7aa2f7?style=flat-square) ![в разработке: 3](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5-3-bb9af7?style=flat-square) ![горит: 6](https://img.shields.io/badge/%D0%B3%D0%BE%D1%80%D0%B8%D1%82-6-f7768e?style=flat-square) ![сейчас: 1](https://img.shields.io/badge/%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-1-e06c75?style=flat-square) ![Must для бизнеса: 8](https://img.shields.io/badge/Must_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0-8-c0392b?style=flat-square) ![всего активных: 20](https://img.shields.io/badge/%D0%B2%D1%81%D0%B5%D0%B3%D0%BE_%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-20-565f89?style=flat-square) ![закрыто за 30 дн: 11](https://img.shields.io/badge/%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D0%BE_%D0%B7%D0%B0_30_%D0%B4%D0%BD-11-9ece6a?style=flat-square)
+![в работе: 1](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-1-7aa2f7?style=flat-square) ![в разработке: 3](https://img.shields.io/badge/%D0%B2_%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5-3-bb9af7?style=flat-square) ![горит: 5](https://img.shields.io/badge/%D0%B3%D0%BE%D1%80%D0%B8%D1%82-5-f7768e?style=flat-square) ![сейчас: 1](https://img.shields.io/badge/%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-1-e06c75?style=flat-square) ![Must для бизнеса: 8](https://img.shields.io/badge/Must_%D0%B4%D0%BB%D1%8F_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0-8-c0392b?style=flat-square) ![всего активных: 20](https://img.shields.io/badge/%D0%B2%D1%81%D0%B5%D0%B3%D0%BE_%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D1%85-20-565f89?style=flat-square) ![закрыто за 30 дн: 11](https://img.shields.io/badge/%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D0%BE_%D0%B7%D0%B0_30_%D0%B4%D0%BD-11-9ece6a?style=flat-square)
 
 <sub>Сводка собрана автоматически 09.12.2026 · не редактируйте этот файл вручную</sub>
 
@@ -19,14 +19,13 @@
 > - `BL-051` [Признак "ОсновнойКонтргаент" в карточках](tasks/BL-051-priznak-osnovnoykontrgaent-v-kartochkah.md) — 30.11 · 🔴 просрочено на 9 дн.
 > - `BL-059` [УКД\|УПД. Доработать заполнение обособленных подразделений](tasks/BL-059-ukd-upd-dorabotat-zapolnenie-obosoblennyh-podraz.md) — 30.11 · 🔴 просрочено на 9 дн.
 > - `BL-063` [Добавить вид контрагента = \Склад\](tasks/BL-063-dobavit-vid-kontragenta-sklad.md) — 30.11 · 🔴 просрочено на 9 дн.
-> - `BL-058` [Создать документ \Счет-фактура на аванс\](tasks/BL-058-sozdat-dokument-schet-faktura-na-avans.md) — 30.11 · 🔴 просрочено на 9 дн.
 > - `BL-046` [Автоматизация оформления заявки на расходование средств](tasks/BL-046-avtomatizatsiya-oformleniya-zayavki-na-rashodova.md) — 01.12 · 🔴 просрочено на 8 дн.
 
 ## 📁 Проекты
 
 | Проект | Прогресс | Активных | Ближайший срок | Страница проекта |
 |:--|:--|:--|:--|:--|
-| **Автоматизация бухгалтерии** | `▰▰▰▰▰▰▱▱▱▱` 15/23 | 8 | `BL-058` 30.11 · 🔴 просрочено на 9 дн. | [открыть ↗](https://tork059.github.io/resan-revitech-buh/) |
+| **Автоматизация бухгалтерии** | `▰▰▰▰▰▰▱▱▱▱` 15/23 | 8 | `BL-046` 01.12 · 🔴 просрочено на 8 дн. | [открыть ↗](https://tork059.github.io/resan-revitech-buh/) |
 | **Оптимизация 1С:УТ** | `▰▰▰▰▰▱▱▱▱▱` 9/17 | 8 | `BL-020` 20.12 · через 11 дн. | [открыть ↗](https://tork059.github.io/resan-ut-optimization/) |
 
 ## 🎯 В работе
@@ -62,6 +61,7 @@ _Нет задач на тестировании._
 | `BL-046` | [Автоматизация оформления заявки на расходование средств](tasks/BL-046-avtomatizatsiya-oformleniya-zayavki-na-rashodova.md) | 📅 Запланирована | 01.12 · 🔴 просрочено на 8 дн. | 🟧 Should | Бухгалтерия |
 | `BL-047` | [Перехватить задачу "Документ "платежная ведомость" и список для загрузки ПП](tasks/BL-047-perehvatit-zadachu-dokument-platezhnaya-vedomost.md) | 📅 Запланирована | — | 🟦 Could | Бухгалтерия |
 | `BL-050` | [КорректировкаДолга. Транзакции под отчет](tasks/BL-050-korrektirovkadolga-tranzaktsii-pod-otchet.md) | 📅 Запланирована | — | 🟥 Must | Бухгалтерия |
+| `BL-058` | [Создать документ \Счет-фактура на аванс\](tasks/BL-058-sozdat-dokument-schet-faktura-na-avans.md) | 📅 Запланирована | 31.12 · через 22 дн. | 🟥 Must | Бухгалтерия |
 
 ## ⚖️ MoSCoW — влияние на систему и бизнес
 
@@ -74,7 +74,7 @@ _Нет задач на тестировании._
 | `BL-060` | [УПД. Доработать заполнение ПП и счетов-фактуры](tasks/BL-060-upd-dorabotat-zapolnenie-pp-i-schetov-faktury.md) | Корректность документооборота | 🔴 В работе |
 | `BL-051` | [Признак "ОсновнойКонтргаент" в карточках](tasks/BL-051-priznak-osnovnoykontrgaent-v-kartochkah.md) | Исключение дублей после обработки УТ и БП | 🟣 В разработке |
 | `BL-059` | [УКД\|УПД. Доработать заполнение обособленных подразделений](tasks/BL-059-ukd-upd-dorabotat-zapolnenie-obosoblennyh-podraz.md) | Корректность документооборота | 🟣 В разработке |
-| `BL-058` | [Создать документ \Счет-фактура на аванс\](tasks/BL-058-sozdat-dokument-schet-faktura-na-avans.md) | Удовлетворение требований ФНС | 🗂 Бэклог |
+| `BL-058` | [Создать документ \Счет-фактура на аванс\](tasks/BL-058-sozdat-dokument-schet-faktura-na-avans.md) | Удовлетворение требований ФНС | 📅 На следующий спринт |
 | `BL-013` | [Настроить запрет правки закрытого периода](tasks/BL-013-nastroit-zapret-pravki-zakrytogo-perioda.md) | Закрытые отчётные периоды не меняются задним числом — достоверность учёта и отчётности | 📅 На следующий спринт |
 | `BL-040` | [Переход с толстого клиента на тонкого](tasks/BL-040-perehod-s-tolstogo-klienta-ne-tonkogo.md) | Существенный прирост производительности в базу 1С:УТ | 🗂 Бэклог |
 | `BL-017` | [Отключить «зомби»-задания и ограничить длительность](tasks/BL-017-otklyuchit-zombi-zadaniya-i-ogranichit-dlitelnos.md) | Риск стабильности: отключённые задания уже запускались днём (20,4 ч одним прогоном), таймаутов нет — повтор кладёт рабочее окно | 🗂 Бэклог |
@@ -120,17 +120,16 @@ _Пусто_
 
 _Всё разобрано_ ✨
 
-## 🗂 Бэклог · 11
+## 🗂 Бэклог · 10
 
 <sub>Хранилище задач, по которым пока не ясны сроки и очередь. На горизонт не попадают, пока их не запланируют.</sub>
 
-<details><summary><b>Показать бэклог · 11</b></summary>
+<details><summary><b>Показать бэклог · 10</b></summary>
 
 | ID | Задача | Проект | MoSCoW | Лежит | Срок |
 |:--|:--|:--|:--|:--|:--|
 | `BL-006` | [Настроить автозапуск обмена, права и уведомления](tasks/BL-006-nastroit-avtozapusk-obmena-prava-i-uvedomleniya.md) | Бухгалтерия | 🟧 Should | 72 дн. | — |
 | `BL-057` | [Бухгалтерия. Универсальная обработка дублей](tasks/BL-057-buhgalteriya-universalnaya-obrabotka-dubley.md) | Бухгалтерия | — | 23 дн. | 21.12 · через 12 дн. |
-| `BL-058` | [Создать документ \Счет-фактура на аванс\](tasks/BL-058-sozdat-dokument-schet-faktura-na-avans.md) | Бухгалтерия | 🟥 Must | 23 дн. | 30.11 · 🔴 просрочено на 9 дн. |
 | `BL-016` | [Разрядить дневные выгрузки Insales и остатков](tasks/BL-016-razryadit-dnevnye-vygruzki-insales-i-ostatkov.md) | Оптимизация УТ | 🟦 Could | 72 дн. | — |
 | `BL-017` | [Отключить «зомби»-задания и ограничить длительность](tasks/BL-017-otklyuchit-zombi-zadaniya-i-ogranichit-dlitelnos.md) | Оптимизация УТ | 🟥 Must | 72 дн. | — |
 | `BL-018` | [Пересобрать расписание ночных заданий](tasks/BL-018-peresobrat-raspisanie-nochnyh-zadaniy.md) | Оптимизация УТ | 🟦 Could | 72 дн. | — |

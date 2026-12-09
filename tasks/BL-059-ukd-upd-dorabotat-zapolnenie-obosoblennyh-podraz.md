@@ -1,8 +1,8 @@
 ---
 id: BL-059
 title: УКД|УПД. Доработать заполнение обособленных подразделений
-status: ready-for-development # inbox | backlog | todo | in-progress | in-development | done | canceled
-priority: ready      # колонка выбирается вручную: now | development | next | later; дедлайн не влияет
+status: in-development # inbox | backlog | todo | in-progress | in-development | done | canceled
+priority: development # колонка выбирается вручную: now | development | next | later; дедлайн не влияет
 moscow: must         # влияние на систему и бизнес: must | should | could | wont
 impact: Корректность документооборота
 type:                # analysis | dev | consult | research | support
@@ -28,3 +28,4 @@ https://docs.google.com/document/d/1o9ljI34vKIAFzqyZx7MPPFho8S5xybZcqRvLJe52Epg/
 - 2026-11-16 — задача заведена (дашборд)
 - 2026-11-20 — Закончил стандартизацию складов по справочникам "Подразделения", "Склады (места хранения)" и карточек складов в справочнике "Контрагенты". Описал логику в ТЗ + выделил несколько важных задач, которые помогут окружить логику правильным созданием карточек и не допускать ошибок в будущем при создании\изменении складов организаций. ТЗ залил в материалы текущей задачи
 - 2026-11-23 — статус: В работе → Готово к реализации; колонка: В работе → Готово к реализации
+- 2026-12-09 — статус: Готово к реализации → В разработке; колонка: Готово к реализации → В разработке

@@ -1,8 +1,8 @@
 ---
 id: BL-063
 title: Добавить вид контрагента = \Склад\
-status: ready-for-development # inbox | backlog | todo | in-progress | in-development | done | canceled
-priority: ready      # колонка выбирается вручную: now | development | next | later; дедлайн не влияет
+status: in-development # inbox | backlog | todo | in-progress | in-development | done | canceled
+priority: development # колонка выбирается вручную: now | development | next | later; дедлайн не влияет
 moscow:              # влияние на систему и бизнес: must | should | could | wont
 impact: Добавление нескольких складов с одинаковыми реквизитами
 type:                # analysis | dev | consult | research | support
@@ -28,3 +28,4 @@ sprint: current
 ## Журнал
 - 2026-11-20 — задача заведена (дашборд)
 - 2026-11-23 — статус: В работе → Готово к реализации; колонка: В работе → Готово к реализации
+- 2026-12-09 — статус: Готово к реализации → В разработке; колонка: Готово к реализации → В разработке

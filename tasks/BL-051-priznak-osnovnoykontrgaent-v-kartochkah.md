@@ -1,8 +1,8 @@
 ---
 id: BL-051
 title: Признак "ОсновнойКонтргаент" в карточках
-status: ready-for-development # inbox | backlog | todo | in-progress | waiting | done | canceled
-priority: ready      # горизонт считается сам: в работе → now; срок ≤ месяца → next; иначе later
+status: in-development # inbox | backlog | todo | in-progress | waiting | done | canceled
+priority: development # горизонт считается сам: в работе → now; срок ≤ месяца → next; иначе later
 moscow: must         # влияние на систему и бизнес: must | should | could | wont
 impact: Исключение дублей после обработки УТ и БП
 type: analysis       # analysis | dev | consult | research | support
@@ -31,3 +31,4 @@ https://docs.google.com/document/d/1hWkFarzRIPAEzowTFEOaAi5o7CFJosGSae-AdohzFY0/
 - 2026-11-13 — срок: 13.11.2026 → 20.11.2026
 - 2026-11-20 — срок: 20.11.2026 → 30.11.2026
 - 2026-11-23 — статус: В работе → Готово к реализации; колонка: В работе → Готово к реализации
+- 2026-12-09 — статус: Готово к реализации → В разработке; колонка: Готово к реализации → В разработке
